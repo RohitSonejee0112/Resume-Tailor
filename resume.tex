@@ -1,0 +1,80 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+
+\pagestyle{empty}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-10pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{5pt}]
+
+\newcommand{\resumeItem}[2]{
+  \item\small{
+    \textbf{#1}{: #2 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{#3} & \textit{#4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-3pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape John Doe} \\ \vspace{1pt}
+    \small 123-456-7890 $|$ johndoe@email.com $|$ linkedin.com/in/johndoe
+\end{center}
+
+\section{Professional Summary}
+\small{Results-driven Software Engineer with 5+ years of experience in full-stack development, cloud computing, and AI integration. Passionate about building scalable applications and optimizing backend infrastructure.}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Technology}{City, State}
+      {Bachelor of Science in Computer Science}{Aug. 2015 -- May 2019}
+  \resumeSubHeadingListEnd
+
+\section{Technical Skills}
+  \resumeSubHeadingListStart
+    \resumeSubItem{Languages}{Python, Java, JavaScript, C++, SQL}
+    \resumeSubItem{Technologies}{React, Node.js, Docker, Kubernetes, AWS, GCP}
+  \resumeSubHeadingListEnd
+
+\section{Projects}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {AI Resume Tailor}{Open Source}
+      {Python, Groq API, Llama 3, LaTeX}{2024}
+      \resumeItemListStart
+        \resumeItem{Automation}{Built a CLI tool to dynamically tailor LaTeX resumes using LLMs.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Work Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Tech Corp}{City, State}
+      {Software Engineer}{June 2019 -- Present}
+      \resumeItemListStart
+        \resumeItem{Backend Development}{Designed and developed microservices using Spring Boot and Python, increasing system throughput by 40\%.}
+        \resumeItem{Cloud Migration}{Led the migration of legacy monolithic applications to AWS, reducing operational costs by 20\%.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\end{document}
